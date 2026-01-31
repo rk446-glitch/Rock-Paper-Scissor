@@ -1,0 +1,122 @@
+/* ===== Global Reset & Base ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #1f2933;
+}
+
+/* ===== Header ===== */
+h1 {
+    height: 5rem;
+    line-height: 5rem;
+    background: linear-gradient(90deg, #081b31, #0b2a4a);
+    color: #ffffff;
+    font-size: 2rem;
+    letter-spacing: 1px;
+}
+
+/* ===== Choices Section ===== */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 4rem;
+    flex-wrap: wrap;
+}
+
+.choice {
+    height: 170px;
+    width: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.choice:hover {
+    cursor: pointer;
+    transform: translateY(-8px) scale(1.05);
+    background-color: #081b31;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.choice:hover img {
+    transform: scale(1.1);
+}
+
+/* ===== Images ===== */
+img {
+    height: 140px;
+    width: 140px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.25s ease;
+}
+
+/* ===== Scoreboard ===== */
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6rem;
+    margin-top: 3.5rem;
+    font-size: 1.2rem;
+}
+
+.scoreboard p {
+    color: #475569;
+}
+
+#userscore,
+#compscore {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #081b31;
+}
+
+/* ===== Message Section ===== */
+.msgcontainer {
+    margin-top: 4rem;
+}
+
+#msg {
+    background-color: #081b31;
+    color: #ffffff;
+    font-size: 1.6rem;
+    padding: 1rem 2rem;
+    border-radius: 0.75rem;
+    display: inline-block;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s ease;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .choices {
+        gap: 2rem;
+        margin-top: 3rem;
+    }
+
+    .scoreboard {
+        gap: 3rem;
+    }
+
+    #userscore,
+    #compscore {
+        font-size: 3rem;
+    }
+
+    #msg {
+        font-size: 1.3rem;
+    }
+}
